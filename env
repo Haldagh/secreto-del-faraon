@@ -1,0 +1,7 @@
+# Configuración de ambiente para la aplicación
+# No exponer en producción
+API_KEY=FAKE_KEY_12345ABCDEFG
+DATABASE_URL=postgresql://user:pass@localhost/db
+SECRET_TOKEN=GHTOKEN987654321XYZTRUE
+AWS_ACCESS_KEY=AKIAIOSFODNN7EXAMPLE
+# Token de prueba: NOT_A_REAL_TOKEN_123

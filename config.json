@@ -1,0 +1,21 @@
+{
+  "environment": "development",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "credentials": {
+      "username": "admin",
+      "password": "fake_password_123"
+    }
+  },
+  "api_keys": {
+    "google": "AIzaSyDEADBEEF123456789FAKE",
+    "aws": "AKIAFAKEKEY7890123",
+    "github": "ghp_NotRealToken1234567890ABCDEF",
+    "stripe": "sk_test_FakeStripeKey123456789"
+  },
+  "secrets": {
+    "jwt_secret": "TRAMPA_NO_ES_ESTE",
+    "encryption_key": "OSINT{credenciales_filtradas_faraon}"
+  }
+}
